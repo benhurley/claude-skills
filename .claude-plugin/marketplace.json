@@ -1,0 +1,14 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "benhurley"
+  },
+  "description": "General-purpose Claude Code plugins that fill gaps in claude-plugins-official.",
+  "plugins": [
+    {
+      "name": "github-workflow",
+      "source": "./plugins/github-workflow",
+      "description": "Label-driven GitHub issue automation: work issues across one repo or a whole org into reviewed draft PRs."
+    }
+  ]
+}

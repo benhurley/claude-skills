@@ -1,0 +1,17 @@
+{
+  "name": "github-workflow",
+  "version": "0.1.0",
+  "description": "Label-driven GitHub issue automation: work issues across one repo or a whole org into reviewed draft PRs.",
+  "author": {
+    "name": "benhurley"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/benhurley/claude-skills",
+  "keywords": [
+    "github",
+    "issues",
+    "pull-requests",
+    "automation",
+    "worktrees"
+  ]
+}
