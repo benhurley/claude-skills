@@ -9,6 +9,11 @@
       "name": "github-workflow",
       "source": "./plugins/github-workflow",
       "description": "Label-driven GitHub issue automation: work issues across one repo or a whole org into reviewed draft PRs."
+    },
+    {
+      "name": "marketing-assets",
+      "source": "./plugins/marketing-assets",
+      "description": "Turn raw product screenshots into marketing and web images, starting with generic iPhone and Android device frames."
     }
   ]
 }

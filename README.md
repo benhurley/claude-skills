@@ -7,6 +7,7 @@ particular client or company.
 | Plugin | Skill | What it does |
 |---|---|---|
 | `github-workflow` | `/github-workflow:work-issues` | Turns labeled GitHub issues into reviewed draft PRs, across one repo or a whole org |
+| `marketing-assets` | `/marketing-assets:device-frame` | Puts a generic iPhone or Android frame around screenshots for marketing and web use |
 
 ## Install
 
@@ -15,6 +16,7 @@ In Claude Code:
 ```
 /plugin marketplace add benhurley/claude-skills
 /plugin install github-workflow@claude-skills
+/plugin install marketing-assets@claude-skills
 ```
 
 Update later with `/plugin marketplace update claude-skills`. To try a local clone instead:
@@ -124,10 +126,31 @@ Your own global instructions (for example `~/.claude/CLAUDE.md`) take precedence
 - Each issue uses several Claude sessions (design, review, implementation), so large batches use a
   lot of your plan's usage.
 
+## device-frame
+
+Give it a screenshot and get back the same screenshot inside a generic phone, at full resolution
+with a transparent background:
+
+```
+/marketing-assets:device-frame home.png iphone
+/marketing-assets:device-frame shots/*.png android, for a landing page
+/marketing-assets:device-frame home.png iphone, 1200x630 social card on our brand colors
+```
+
+Plain requests work too, such as "put this screenshot in an Android phone". Options cover frame
+color, drop shadow, solid or gradient backgrounds, exact output sizes, and PNG, WebP or JPEG.
+Portrait and landscape both work. Originals are never modified.
+
+It needs Python 3.9+. On first use it installs [Pillow](https://python-pillow.org) into its own
+environment at `~/.cache/device-frame/venv`.
+
+The frames are generic drawings, with no logos or exact model replicas.
+
 ## Layout
 
 ```
 .claude-plugin/marketplace.json            catalog of plugins in this repo
 plugins/<plugin>/.claude-plugin/plugin.json
 plugins/<plugin>/skills/<skill>/SKILL.md
+plugins/<plugin>/skills/<skill>/scripts/   helper scripts, if the skill has any
 ```

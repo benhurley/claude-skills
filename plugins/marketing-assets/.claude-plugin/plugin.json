@@ -1,0 +1,17 @@
+{
+  "name": "marketing-assets",
+  "version": "0.1.0",
+  "description": "Turn raw product screenshots into marketing and web images, starting with generic iPhone and Android device frames.",
+  "author": {
+    "name": "benhurley"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/benhurley/claude-skills",
+  "keywords": [
+    "marketing",
+    "screenshots",
+    "device-frame",
+    "mockup",
+    "images"
+  ]
+}
